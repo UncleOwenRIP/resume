@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>body{margin:0}</style>
-<title>Mike Saver Gaming Resume</title>
+<title>Mike Saver Games Resume</title>
 <meta name="description" content="Mike Saver: product and developer marketing leader. Director of Product and Developer Marketing, Unity Engine.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -55,6 +55,21 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   text-transform: uppercase; color: var(--muted);
 }
 
+.topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 36px; }
+.dl {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; letter-spacing: .04em;
+  text-transform: uppercase; text-decoration: none; color: var(--surface); background: var(--accent);
+  padding: 10px 16px; border-radius: 6px; white-space: nowrap;
+}
+.dl:hover { filter: brightness(1.1); }
+.headline {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(36px, 6.4vw, 76px); line-height: .98; letter-spacing: -.03em;
+  margin: 0; max-width: 17ch; text-wrap: balance;
+}
+.who { font-family: var(--display); font-weight: 500; font-size: clamp(18px, 2.2vw, 24px); line-height: 1.3; margin: 24px 0 0; text-wrap: balance; }
+.who b { font-weight: 800; }
+.who em { font-style: normal; color: var(--accent); font-weight: 700; }
 /* Header */
 header { padding-block: 64px 40px; }
 .name {
@@ -79,7 +94,7 @@ header { padding-block: 64px 40px; }
 
 /* Proof band */
 .proof { background: var(--surface); border-block: 1px solid var(--rule); }
-.proof .wrap { padding-block: 48px; display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; }
+.proof .wrap { padding-block: 48px; }
 .proof h2, section h2 {
   font-family: var(--display); font-weight: 700; font-size: 15px; letter-spacing: .02em; margin: 0 0 20px;
 }
@@ -99,7 +114,7 @@ header { padding-block: 64px 40px; }
 .scale span { font-family: var(--mono); font-size: 11px; color: var(--muted); }
 .caption { font-size: 14px; color: var(--muted); margin: 16px 0 0; max-width: 46ch; }
 
-.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 24px; align-content: start; min-width: 0; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 24px; align-content: start; min-width: 0; }
 .stat b {
   display: block; font-family: var(--display); font-weight: 800; font-size: clamp(32px, 4vw, 44px);
   line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums;
@@ -132,9 +147,21 @@ section { padding-block: 56px 8px; }
 
 footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
 
+.also { margin: 0; color: var(--muted); max-width: 70ch; }
+.contact div { display: flex; align-items: center; }
 @media (max-width: 760px) {
-  header { padding-block: 40px 28px; }
-  .proof .wrap { grid-template-columns: 1fr; gap: 40px; }
+  header { padding-block: 28px 20px; }
+  .topbar { margin-bottom: 24px; }
+  .who { margin-top: 14px; }
+  .contact { margin-top: 16px; }
+  .summary { font-size: 16px; padding-bottom: 28px; }
+  .proof .wrap { padding-block: 28px; }
+  section { padding-block: 32px 0; }
+  .pillars { gap: 18px !important; }
+  .job { padding-block: 18px; }
+  .job h3 { font-size: 18px; margin-bottom: 8px; }
+  footer { padding-block: 32px 40px; }
+  .stats { grid-template-columns: 1fr 1fr; gap: 20px 16px; }
   .job { grid-template-columns: 1fr; gap: 8px; }
   .two, .pillars { grid-template-columns: 1fr; gap: 32px; }
 }
@@ -155,62 +182,40 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
 
 <div class="wrap">
   <header>
-    <p class="label">Games marketing · creators, community, launches · Boston area</p>
-    <h1 class="name">Mike Saver</h1>
-    <p class="role">Director of Product and Developer Marketing, <b>Unity Engine</b></p>
+    <div class="topbar">
+      <p class="label" style="margin:0">Games marketing · Boston area</p>
+      <a class="dl" href="Mike-Saver-Resume-Games.pdf" download>PDF resume <span aria-hidden="true">↓</span></a>
+    </div>
+    <h1 class="headline">Players, creators, community.</h1>
+    <p class="who"><b>Mike Saver</b> · Director of Product and Developer Marketing, <em>Unity Engine</em></p>
     <div class="contact">
-      <div><span>Email</span>&nbsp; <span style="color:var(--ink)" id="email">mike.saver@gmail.com</span><button class="copy" id="copy-email" type="button">Copy</button></div>
-      <div><span>LinkedIn</span>&nbsp; <a href="https://www.linkedin.com/in/mikesaver/" target="_blank" rel="noopener">linkedin.com/in/mikesaver</a></div>
-      <div><span>Based in</span>&nbsp; Waltham, MA</div>
+      <div><span id="email">mike.saver@gmail.com</span><button class="copy" id="copy-email" type="button">Copy</button></div>
+      <div><a href="https://www.linkedin.com/in/mikesaver/" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
   </header>
 
-  <p class="summary">I market games and the tools behind them, to the people who make them and the people who play them. At Unity I run launches, creator and influencer programs, community channels, livestreams, and stage moments at GDC, Gamescom, and Unite, with a 22-person team across Product Marketing, Technical Content, and Production. I judge the work by what happens after launch day: players and developers who show up, stay, and keep coming back.</p>
+  <p class="summary">I lead games marketing from launch through live: positioning, launches, creators, community, and the beats that keep players coming back. I run a 22-person team at Unity.</p>
 </div>
 
 <div class="proof">
   <div class="wrap">
-    <div class="adoption">
-      <h2>Launch through live: Unity 6 adoption, year over year</h2>
-      <div class="bars" role="img" aria-label="Unity version adoption rose from 51 percent to 67 percent year over year">
-        <div class="bar-row"><span class="label">Before</span><div class="track"><div class="fill old" style="width:51%">51%</div></div></div>
-        <div class="bar-row"><span class="label">After launch</span><div class="track"><div class="fill new" style="width:67%">67%</div></div></div>
-      </div>
-      <div class="scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div>
-      <p class="caption">A 31% lift in adoption of the current engine version, with users growing from 1.3M to 1.4M.</p>
-    </div>
     <div class="stats">
-      <div class="stat"><b>6M+</b><span>impressions for Unity's first Made with Unity sale on Steam</span></div>
-      <div class="stat"><b>192%</b><span>YoY YouTube viewership growth for the Indie Survival Guide creator series</span></div>
-      <div class="stat"><b>10+</b><span>creator and studio partners: game-dev YouTubers, streamers, and studios</span></div>
-      <div class="stat"><b>1.4M</b><span>Unity users after the Unity 6 launch, up from 1.3M</span></div>
+      <div class="stat"><b>6M+</b><span>impressions, Unity's first Made with Unity sale on Steam</span></div>
+      <div class="stat"><b>+192%</b><span>YoY YouTube views, Indie Survival Guide creator series</span></div>
+      <div class="stat"><b>51→67%</b><span>Unity 6 adoption, launch through live</span></div>
+      <div class="stat"><b>10+</b><span>creator and studio partners</span></div>
     </div>
   </div>
 </div>
 
 <div class="wrap">
   <section>
-    <h2>What I bring to a games team</h2>
+    <h2>What I bring</h2>
     <div class="pillars">
-      <div class="pillar"><h3>Creators &amp; influencers</h3><p>Run influencer campaigns for launches and live moments, and manage paid and sponsored partnerships with game-dev YouTubers, streamers, and studios. Built ongoing creator programs, including the Indie Survival Guide series and showcases of studios making games with Unity.</p></div>
-      <div class="pillar"><h3>Community &amp; live</h3><p>My team runs and feeds Unity's community channels and produces Unity's livestreams. I set up the loops that turn community and developer feedback into roadmap changes.</p></div>
-      <div class="pillar"><h3>Launches &amp; storefronts</h3><p>Led Unity's first Made with Unity sale on Steam (6M+ impressions), promoting games built with Unity to players. My team makes Asset Store pages, sample game showcases, YouTube videos, and Shorts for launches.</p></div>
-      <div class="pillar"><h3>Stage &amp; events</h3><p>Run sessions and present at GDC, Gamescom, and Unite, and on Unity's livestreams, putting launches in front of developers and players.</p></div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Skills</h2>
-    <div class="skills">
-      <span class="chip">Influencer &amp; creator marketing</span>
-      <span class="chip">Community &amp; livestreams</span>
-      <span class="chip">Launch, reveal &amp; live beats</span>
-      <span class="chip">Steam &amp; storefront marketing</span>
-      <span class="chip">YouTube, Shorts &amp; showcase content</span>
-      <span class="chip">Events: GDC, Gamescom, Unite</span>
-      <span class="chip">Player &amp; developer insights</span>
-      <span class="chip">Competitive positioning</span>
-      <span class="chip">Team leadership &amp; mentorship</span>
+      <div class="pillar"><h3>Positioning &amp; launches</h3><p>Positioning and launch messaging that carries from launch day into live adoption.</p></div>
+      <div class="pillar"><h3>Live beats &amp; retention</h3><p>Steam events, YouTube series, and livestreams that keep players engaged after launch.</p></div>
+      <div class="pillar"><h3>Creators &amp; influencers</h3><p>Influencer campaigns and paid partnerships with YouTubers, streamers, and studios.</p></div>
+      <div class="pillar"><h3>Community &amp; social</h3><p>Community channels, YouTube, and Shorts, with player feedback flowing back to the team.</p></div>
     </div>
   </section>
 
@@ -218,64 +223,42 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
     <h2>Experience</h2>
 
     <article class="job">
-      <div class="when"><span class="co">Unity Technologies</span>Aug 2021 – present<br>Framingham, MA</div>
+      <div class="when"><span class="co">Unity Technologies</span>Aug 2021 – present</div>
       <div>
         <h3>Director of Product and Developer Marketing, Unity Engine</h3>
         <ul>
-          <li>Led Unity's first Made with Unity sale on Steam, promoting games built with Unity to players, with 6M+ impressions.</li>
-          <li>Run creator and influencer campaigns and paid partnerships with game-dev YouTubers, streamers, and studios; scaled the Indie Survival Guide series to 192% YoY YouTube viewership growth.</li>
-          <li>Drove the Unity 6 launch through live adoption: version adoption rose from 51% to 67% YoY (+31%) and users grew from 1.3M to 1.4M.</li>
-          <li>Own community channels and livestreams, run stage moments at GDC, Gamescom, and Unite, and feed community feedback into the roadmap.</li>
-          <li>Lead a 22-person global organization spanning Product Marketing, Technical Content, and Production, producing Asset Store pages, sample game showcases, YouTube videos, and Shorts.</li>
-          <li>Partner with the CMO and GTM VPs to present multi-year roadmaps and business metrics to the CEO and executive team; own a $1M departmental P&amp;L across Games, Industry, and Ads.</li>
+          <li>Led Unity's first Made with Unity sale on Steam, putting games built with Unity in front of players: 6M+ impressions.</li>
+          <li>Run influencer campaigns and paid creator partnerships; grew the Indie Survival Guide series 192% YoY on YouTube.</li>
+          <li>Took Unity 6 from launch through live: adoption 51% → 67% YoY, users 1.3M → 1.4M.</li>
+          <li>Own community channels and livestreams; present at GDC, Gamescom, and Unite.</li>
+          <li>Lead 22 people across Product Marketing, Technical Content, and Production; own a $1M P&amp;L.</li>
         </ul>
       </div>
     </article>
 
     <article class="job">
-      <div class="when"><span class="co">Skillsoft</span>Jan 2019 – Aug 2021<br>Boston, MA</div>
+      <div class="when"><span class="co">Skillsoft</span>Jan 2019 – Aug 2021</div>
       <div>
-        <h3>Senior Manager, Global Portfolio Marketing, Technology &amp; Developer Solutions</h3>
-        <ul>
-          <li>Led marketing strategy for a $133M portfolio of technology and developer learning solutions across Cloud, Data, Security, DevOps, and AI.</li>
-          <li>Returned a declining portfolio to growth within two years, managing an agile team of 5 on multi-channel campaigns that raised inquiries 60% and Inquiry-to-MQL conversion 125%.</li>
-                  </ul>
+        <h3>Senior Manager, Global Portfolio Marketing</h3>
+        <ul><li>Returned a declining $133M portfolio to growth; inquiries +60%, Inquiry-to-MQL +125%.</li></ul>
       </div>
     </article>
 
     <article class="job">
-      <div class="when"><span class="co">Cengage Learning</span>May 2011 – Dec 2018<br>Boston, MA</div>
+      <div class="when"><span class="co">Cengage Learning</span>May 2011 – Dec 2018</div>
       <div>
         <h3>Marketing Manager</h3>
-        <span class="award">2017 Marketing Manager of the Year (STEM)</span>
-        <ul>
-          <li>Revitalized the Statistics business, growing market share and driving record digital adoption and usage across 1.5M+ students.</li>
-          <li>Led national campaigns, customer advisory boards, and market research to shape positioning and support growth across key STEM disciplines.</li>
-        </ul>
+        <ul><li>2017 Marketing Manager of the Year (STEM); record digital adoption across 1.5M+ students.</li></ul>
       </div>
     </article>
   </section>
 
   <section>
-    <div class="two">
-      <div>
-        <h2>Education</h2>
-        <p>Suffolk University, Boston, MA<br>Bachelor of Arts in English and Art History, 2010</p>
-      </div>
-      <div>
-        <h2>Tools &amp; credentials</h2>
-        <ul>
-          <li>Unity, C#, Python, HTML/CSS</li>
-          <li>Complete C# Unity Game Developer 3D</li>
-          <li>Salesforce, Asana, Workfront, Sanity</li>
-          <li>DevOps Enterprise Developer · Software Product Owner</li>
-          <li>Pragmatic Marketing: Launch &amp; Foundations</li>
-        </ul>
-      </div>
-    </div>
+    <h2>Also</h2>
+    <p class="also">BA, Suffolk University · Unity, C#, Python · Complete C# Unity Game Developer 3D · Pragmatic Marketing</p>
   </section>
 
-  <footer>Mike Saver · Games and developer marketing · <a href="https://www.linkedin.com/in/mikesaver/" target="_blank" rel="noopener">Connect on LinkedIn</a></footer>
+  <footer><a class="dl" href="Mike-Saver-Resume-Games.pdf" download>PDF resume <span aria-hidden="true">↓</span></a></footer>
 </div>
 
 <script>
