@@ -123,6 +123,9 @@ section { padding-block: 56px 8px; }
 .job li::marker { color: var(--accent); }
 .award { display: inline-block; font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 10px; }
 
+.pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 40px; }
+.pillar h3 { font-family: var(--display); font-weight: 700; font-size: 19px; margin: 0 0 8px; color: var(--accent); }
+.pillar p { margin: 0; max-width: 52ch; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .two p { margin: 0; max-width: 52ch; }
 .two ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
@@ -133,7 +136,7 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
   header { padding-block: 40px 28px; }
   .proof .wrap { grid-template-columns: 1fr; gap: 40px; }
   .job { grid-template-columns: 1fr; gap: 8px; }
-  .two { grid-template-columns: 1fr; gap: 32px; }
+  .two, .pillars { grid-template-columns: 1fr; gap: 32px; }
 }
 @media (max-width: 420px) {
   .stats { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
@@ -152,7 +155,7 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
 
 <div class="wrap">
   <header>
-    <p class="label">Games &amp; developer marketing · Boston area</p>
+    <p class="label">Games marketing · creators, community, launches · Boston area</p>
     <h1 class="name">Mike Saver</h1>
     <p class="role">Director of Product and Developer Marketing, <b>Unity Engine</b></p>
     <div class="contact">
@@ -162,13 +165,13 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
     </div>
   </header>
 
-  <p class="summary">I market to the people who make games. At Unity I lead a 22-person team across Product Marketing, Technical Content, and Production, and run go-to-market for engine releases, creator content, and AI developer tooling. My focus is adoption that lasts past launch day: developers who upgrade, stay, and keep building.</p>
+  <p class="summary">I market games and the tools behind them, to the people who make them and the people who play them. At Unity I run launches, creator and influencer programs, community channels, livestreams, and stage moments at GDC, Gamescom, and Unite, with a 22-person team across Product Marketing, Technical Content, and Production. I judge the work by what happens after launch day: players and developers who show up, stay, and keep coming back.</p>
 </div>
 
 <div class="proof">
   <div class="wrap">
     <div class="adoption">
-      <h2>Unity 6: developers on the current engine version, year over year</h2>
+      <h2>Launch through live: Unity 6 adoption, year over year</h2>
       <div class="bars" role="img" aria-label="Unity version adoption rose from 51 percent to 67 percent year over year">
         <div class="bar-row"><span class="label">Before</span><div class="track"><div class="fill old" style="width:51%">51%</div></div></div>
         <div class="bar-row"><span class="label">After launch</span><div class="track"><div class="fill new" style="width:67%">67%</div></div></div>
@@ -177,26 +180,36 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
       <p class="caption">A 31% lift in adoption of the current engine version, with users growing from 1.3M to 1.4M.</p>
     </div>
     <div class="stats">
+      <div class="stat"><b>6M+</b><span>impressions for Unity's first Made with Unity sale on Steam</span></div>
+      <div class="stat"><b>192%</b><span>YoY YouTube viewership growth for the Indie Survival Guide creator series</span></div>
+      <div class="stat"><b>10+</b><span>creator and studio partners: game-dev YouTubers, streamers, and studios</span></div>
       <div class="stat"><b>1.4M</b><span>Unity users after the Unity 6 launch, up from 1.3M</span></div>
-      <div class="stat"><b>192%</b><span>YoY YouTube viewership growth for the Indie Survival Guide</span></div>
-      <div class="stat"><b>1B+</b><span>CLI events for Unity's AI developer tooling in its first six months</span></div>
-      <div class="stat"><b>22</b><span>people led across PMM, Technical Content, and Production</span></div>
     </div>
   </div>
 </div>
 
 <div class="wrap">
   <section>
-    <h2>What I do</h2>
+    <h2>What I bring to a games team</h2>
+    <div class="pillars">
+      <div class="pillar"><h3>Creators &amp; influencers</h3><p>Run influencer campaigns for launches and live moments, and manage paid and sponsored partnerships with game-dev YouTubers, streamers, and studios. Built ongoing creator programs, including the Indie Survival Guide series and showcases of studios making games with Unity.</p></div>
+      <div class="pillar"><h3>Community &amp; live</h3><p>My team runs and feeds Unity's community channels and produces Unity's livestreams. I set up the loops that turn community and developer feedback into roadmap changes.</p></div>
+      <div class="pillar"><h3>Launches &amp; storefronts</h3><p>Led Unity's first Made with Unity sale on Steam (6M+ impressions), promoting games built with Unity to players. My team makes store pages, showcase reels, key art, and campaign creative for launches.</p></div>
+      <div class="pillar"><h3>Stage &amp; events</h3><p>Run sessions and present at GDC, Gamescom, and Unite, and on Unity's livestreams, putting launches in front of developers and players.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
     <div class="skills">
-      <span class="chip">Developer &amp; creator marketing</span>
-      <span class="chip">Launch through live adoption</span>
-      <span class="chip">Creator content &amp; YouTube</span>
-      <span class="chip">Game engine positioning</span>
-      <span class="chip">Competitive intelligence</span>
-      <span class="chip">Pricing &amp; packaging</span>
-      <span class="chip">AI developer tools</span>
-      <span class="chip">Developer research &amp; insights</span>
+      <span class="chip">Influencer &amp; creator marketing</span>
+      <span class="chip">Community &amp; livestreams</span>
+      <span class="chip">Launch, reveal &amp; live beats</span>
+      <span class="chip">Steam &amp; storefront marketing</span>
+      <span class="chip">Key art &amp; showcase creative</span>
+      <span class="chip">Events: GDC, Gamescom, Unite</span>
+      <span class="chip">Player &amp; developer insights</span>
+      <span class="chip">Competitive positioning</span>
       <span class="chip">Team leadership &amp; mentorship</span>
     </div>
   </section>
@@ -209,13 +222,12 @@ footer { padding-block: 56px 64px; color: var(--muted); font-size: 14px; }
       <div>
         <h3>Director of Product and Developer Marketing, Unity Engine</h3>
         <ul>
-          <li>Drove the Unity 6 GTM that lifted version adoption from 51% to 67% YoY (+31%) and grew users from 1.3M to 1.4M.</li>
-          <li>Led Unity's inaugural Steam sale and scaled the "Indie Survival Guide" creator series to 192% YoY YouTube viewership growth.</li>
-          <li>Lead GTM for core engine updates and emerging AI technologies; Unity's AI developer tooling passed 1B+ CLI events in its first six months.</li>
-          <li>Build positioning against rival engines and turn it into battlecards and market-intelligence readouts; shape pricing and packaging through willingness-to-pay research.</li>
-          <li>Lead a 22-person global organization spanning Product Marketing, Technical Content, and Production; manage a team of managers.</li>
+          <li>Led Unity's first Made with Unity sale on Steam, promoting games built with Unity to players, with 6M+ impressions.</li>
+          <li>Run creator and influencer campaigns and paid partnerships with game-dev YouTubers, streamers, and studios; scaled the Indie Survival Guide series to 192% YoY YouTube viewership growth.</li>
+          <li>Drove the Unity 6 launch through live adoption: version adoption rose from 51% to 67% YoY (+31%) and users grew from 1.3M to 1.4M.</li>
+          <li>Own community channels and livestreams, run stage moments at GDC, Gamescom, and Unite, and feed community feedback into the roadmap.</li>
+          <li>Lead a 22-person global organization spanning Product Marketing, Technical Content, and Production, producing store pages, showcase reels, key art, and campaign creative.</li>
           <li>Partner with the CMO and GTM VPs to present multi-year roadmaps and business metrics to the CEO and executive team; own a $1M departmental P&amp;L across Games, Industry, and Ads.</li>
-          <li>Implemented AI-native workflows across Product Marketing and Technical Content, using agents, reusable skills, artifact templates, and dashboards.</li>
         </ul>
       </div>
     </article>
